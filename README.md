@@ -1,6 +1,5 @@
 ## Hi there, I'm Eric <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="28px" alt="Wave">
 
-<img align="right" width="170" style="border-radius: 50%;" src="https://raw.githubusercontent.com/Eric-ciccotti/Eric-ciccotti/main/pirate-1986.jpg" alt="Eric Pirate 1986 Avatar" />
 
 [![LinkedIn Badge](https://img.shields.io/badge/-Eric_Ciccotti-0A66C2?style=flat-square&logo=Linkedin&logoColor=white)](https://www.linkedin.com/)
 [![Follow](https://img.shields.io/github/followers/Eric-ciccotti?label=Follow&style=social)](https://github.com/Eric-ciccotti)
