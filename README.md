@@ -16,7 +16,7 @@ Full-stack and integration engineer with **5.5 years of continuous experience** 
 Hands-on experience bridging engineering squads, product stakeholders, and production operations:
 - **Customer & Enterprise Integration:** Designing, documenting, and troubleshooting **REST APIs** (*OpenAPI / Swagger*), data migrations (*MongoDB, PostgreSQL*), and client-facing workflows.
 - **AI Agent & MCP Tooling:** Building structured **Model Context Protocol (MCP)** integrations, reusable agent skills (`AGENTS.md`, tool schemas, deterministic verification hooks), and LLM-assisted engineering workflows in TypeScript and Node.js.
-- **Production Operations & Cloud:** Operating React / TypeScript consoles for **Kubernetes, Rancher, and cloud billing/resources**, CI/CD pipelines, automated testing, and L2/L3 defect triage.
+- **Production Operations & Cloud:** Building React / TypeScript customer web consoles for **public cloud products**, CI/CD pipelines, automated testing, and L2/L3 defect triage.
 
 ---
 
@@ -27,14 +27,14 @@ Hands-on experience bridging engineering squads, product stakeholders, and produ
 | **Languages & Web** | TypeScript, JavaScript (ES2023+), React, Next.js, Node.js, NestJS, HTML/CSS |
 | **APIs & Data** | REST APIs, OpenAPI / Swagger, Postman, JSON Schema, MongoDB, PostgreSQL (SQL), Prisma |
 | **AI & Agent Engineering** | Model Context Protocol (MCP), LLM Tool Calling (OpenAI / Gemini / Claude compatible APIs), Agentic Workflows (`AGENTS.md`, Skills, Hooks) |
-| **Cloud, Ops & Delivery** | Docker, Kubernetes, Rancher, GitLab CI / GitHub Actions, Jira, Confluence, SonarQube, Agile Scrum |
+| **Cloud, Ops & Delivery** | Docker, Docker Compose, GitLab CI / GitHub Actions, Jira, Confluence, SonarQube, Agile Scrum |
 
 ---
 
 ### Experience Snapshot
 
 - **Independent R&D — AI Workflows & API Tooling** *(2026)* — MCP servers, API connectors, mobile/web prototyping, and automated QA pipelines.
-- **OVHcloud** *(2024 – 2025)* — Front-End Engineer, Public Cloud Console (*Kubernetes, Rancher, Savings Plans*).
+- **OVHcloud** *(2024 – 2025)* — Front-End Engineer, Public Cloud Customer Web Console (*React, TypeScript*).
 - **FDJ UNITED** *(2023 – 2024)* — Full-Stack Engineer, Retail Platform & Central Business CMS (*REST APIs, OpenAPI, MongoDB → PostgreSQL migrations*).
 - **Malakoff Humanis** *(2020 – 2022)* — Software Engineer, Internal B2B Sales & Contracting Portal *PULSE*.
 
@@ -42,4 +42,4 @@ Hands-on experience bridging engineering squads, product stakeholders, and produ
 
 ### Featured Open-Source Tooling
 
-- **[mcp-openapi-diagnostics](https://github.com/Eric-ciccotti/mcp-openapi-diagnostics)** *(TypeScript · Node.js · MCP)* — Zero-dependency **Model Context Protocol** stdio server for OpenAPI 3.x contract checks, SSRF-safe HTTP endpoint diagnostics, and JWT/Bearer/API-key/PII log redaction prior to LLM inference.
+- **[mcp-openapi-diagnostics](https://github.com/Eric-ciccotti/mcp-openapi-diagnostics)** *(TypeScript · Node.js · MCP)* — Zero-dependency **Model Context Protocol** stdio server for OpenAPI 3.x contract checks, safe public API health pings, and automatic secret/email masking in logs before sending them to an AI.
