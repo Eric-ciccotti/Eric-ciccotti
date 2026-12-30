@@ -37,3 +37,9 @@ Hands-on experience bridging engineering squads, product stakeholders, and produ
 - **OVHcloud** *(2024 – 2025)* — Front-End Engineer, Public Cloud Console (*Kubernetes, Rancher, Savings Plans*).
 - **FDJ UNITED** *(2023 – 2024)* — Full-Stack Engineer, Retail Platform & Central Business CMS (*REST APIs, OpenAPI, MongoDB → PostgreSQL migrations*).
 - **Malakoff Humanis** *(2020 – 2022)* — Software Engineer, Internal B2B Sales & Contracting Portal *PULSE*.
+
+---
+
+### Featured Open-Source Tooling
+
+- **[mcp-openapi-diagnostics](https://github.com/Eric-ciccotti/mcp-openapi-diagnostics)** *(TypeScript · Node.js · MCP)* — Zero-dependency **Model Context Protocol** stdio server for OpenAPI 3.x contract checks, SSRF-safe HTTP endpoint diagnostics, and JWT/Bearer/API-key/PII log redaction prior to LLM inference.
